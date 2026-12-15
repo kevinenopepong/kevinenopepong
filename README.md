@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @kevinenopepong
-- 👀 I’m interested in datascience, devweb and devapp..
-- 🌱 I’m currently learning ..datascience.
+- 👀 I’m interested in data analyse, data science and IA
+- 🌱 I’m currently learning ..data analyse.
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
